@@ -17,15 +17,17 @@
   },
   "j52732906726": {
    "id": "j52732906726",
-   "title": "弹幕抓取",
+   "title": "【TF家族练习生】《第肆象限》演唱会VCR花絮 (1P)",
    "mode": "history",
-   "status": "running",
+   "status": "done",
+   "message": "历史弹幕已全部爬完",
+   "stateRun": 52732906726,
    "lastRun": 52732906726,
-   "items": 0,
-   "danmaku": 0,
+   "items": 1,
+   "danmaku": 49837,
    "deleted": 0,
    "createdAt": 1798627260733,
-   "updatedAt": 1798627274871
+   "updatedAt": 1798627325681
   }
  }
 }
