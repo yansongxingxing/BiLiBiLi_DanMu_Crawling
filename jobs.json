@@ -19,16 +19,13 @@
    "id": "j52732906726",
    "title": "弹幕抓取",
    "mode": "history",
-   "status": "login",
-   "message": "等待扫码登录",
-   "qr": "https://passport.bilibili.com/x/passport-tv-login/h5/qrcode/auth?auth_code=71d8f5db0fd3118380c07579e7b0f651",
-   "qrExpiresAt": 1798627436439,
+   "status": "running",
    "lastRun": 52732906726,
    "items": 0,
    "danmaku": 0,
    "deleted": 0,
    "createdAt": 1798627260733,
-   "updatedAt": 1798627261627
+   "updatedAt": 1798627274871
   }
  }
 }
